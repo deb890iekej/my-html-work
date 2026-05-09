@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q3 Layout</title>
+    <style>
+        .layout {
+            border: 2px solid black;
+        }
+
+        .header, .footer {
+            background: gold;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .main {
+            display: flex;
+        }
+
+        .nav, .ads {
+            width: 20%;
+            background: yellow;
+            padding: 20px;
+        }
+
+        .article {
+            width: 60%;
+            background: orange;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="layout">
+    <div class="header">Header</div>
+
+    <div class="main">
+        <div class="nav">Nav</div>
+        <div class="article">Article</div>
+        <div class="ads">Ads</div>
+    </div>
+
+    <div class="footer">Footer</div>
+</div>
+
+</body>
+</html>
